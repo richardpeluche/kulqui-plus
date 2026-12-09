@@ -149,7 +149,7 @@ async function boot() {
 }
 
 /* ===== Licencias (clave free de 5 días / premium anual) ===== */
-const WA = '593988928651', SITIO = 'https://richardpeluche.github.io/kulqui-plus/';
+const WA = '593988928651', SITIO = 'https://ricchary.com/kulqui/';
 const waVenta = txt => `https://wa.me/${WA}?text=${encodeURIComponent(txt)}`;
 const PREMIUM_MSG = 'Hola, quiero adquirir Kulqui+ premium (licencia anual).';
 const devId = () => { let d = localStorage.getItem('kq_dev'); if (!d) { d = crypto.randomUUID ? crypto.randomUUID() : uid() + uid(); localStorage.setItem('kq_dev', d); } return d; };
